@@ -166,5 +166,13 @@
     "path": "xfdmnext.json",
     "updateTime": "1795014593647",
     "api": "2"
+  },
+  {
+    "name": "huazidm",
+    "version": "1.0",
+    "icon": "https://www.huazidm.com/favicon.ico",
+    "path": "huazidm.json",
+    "updateTime": "1796520232927",
+    "api": "2"
   }
 ]
