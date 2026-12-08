@@ -1,0 +1,61 @@
+{
+  "api": "2",
+  "version": "1.0",
+  "name": "bnl",
+  "iconUrl": "https://bangumi.nl/favicon.ico",
+  "baseUrl": "https://bangumi.nl",
+  "searchUrl": "",
+  "searchList": "",
+  "searchName": "",
+  "searchLink": "",
+  "lineNames": "",
+  "lineList": "",
+  "episode": "",
+  "searchMode": "api",
+  "chapterMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "method": "GET",
+      "url": "https://bangumi.nl/api/animes/search",
+      "headers": {
+        "x-bangumi-app": "client"
+      },
+      "query": {
+        "keyword": "{keyword}",
+        "page": "1"
+      }
+    },
+    "listPath": "$.data.list[*]",
+    "namePath": "$.title_cn",
+    "sourcePath": "$.id"
+  },
+  "chapterApiConfig": {
+    "request": {
+      "method": "GET",
+      "url": "https://bangumi.nl/api/series/by-anime/{source}",
+      "headers": {
+        "x-bangumi-app": "client"
+      }
+    },
+    "format": "nested",
+    "roadsPath": "",
+    "roadNamePath": "",
+    "episodesPath": "$.data[*]",
+    "episodeNamePath": "$.sort",
+    "episodeUrlPath": "$.source_series_id",
+    "episodePage": {
+      "url": "https://bangumi.nl/watch/{episodeUrl}",
+      "query": {}
+    }
+  },
+  "antiCrawlerConfig": {
+    "enabled": false,
+    "captchaType": 1,
+    "captchaImage": "",
+    "captchaInput": "",
+    "captchaButton": "",
+    "captchaDetectType": 1,
+    "captchaDetectValue": "",
+    "captchaScript": ""
+  }
+}

@@ -174,5 +174,21 @@
     "path": "huazidm.json",
     "updateTime": "1796520232927",
     "api": "2"
+  },
+  {
+    "name": "bnl",
+    "version": "1.0",
+    "icon": "https://bangumi.nl/favicon.ico",
+    "path": "bnl.json",
+    "updateTime": "1796711828990",
+    "api": "2"
+  },
+  {
+    "name": "xzh",
+    "version": "1.0",
+    "icon": "https://xzhacg.com/favicon.ico",
+    "path": "xzh.json",
+    "updateTime": "1796711828992",
+    "api": "1"
   }
 ]

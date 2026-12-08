@@ -1,0 +1,24 @@
+{
+  "api": "1",
+  "version": "1.0",
+  "name": "xzh",
+  "iconUrl": "https://xzhacg.com/favicon.ico",
+  "baseUrl": "https://xzhacg.com",
+  "searchUrl": "https://xzhacg.com/search/{keyword}/",
+  "searchList": "//div[@class='uk-animation-slide-bottom-small']",
+  "searchName": "//h3",
+  "searchLink": "//a",
+  "lineNames": "",
+  "lineList": "//div[@class='episode-grid']",
+  "episode": "//button/ancestor::html//link[@rel='canonical'] | //a",
+  "antiCrawlerConfig": {
+    "enabled": false,
+    "captchaType": 1,
+    "captchaImage": "",
+    "captchaInput": "",
+    "captchaButton": "",
+    "captchaDetectType": 1,
+    "captchaDetectValue": "",
+    "captchaScript": ""
+  }
+}
