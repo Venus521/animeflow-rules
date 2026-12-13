@@ -190,5 +190,13 @@
     "path": "xzh.json",
     "updateTime": "1796711828992",
     "api": "1"
+  },
+  {
+    "name": "zakoway",
+    "version": "1.1",
+    "icon": "https://zakoway.com/favicon.ico",
+    "path": "zakoway.json",
+    "updateTime": "1797150046726",
+    "api": "2"
   }
 ]
