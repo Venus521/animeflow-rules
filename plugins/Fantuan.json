@@ -1,0 +1,24 @@
+{
+  "api": "1",
+  "version": "3.0",
+  "name": "Fantuan",
+  "iconUrl": "https://acgfta.com/favicon.ico",
+  "baseUrl": "https://acgfta.com/",
+  "searchUrl": "https://acgfta.com/anime/search?q={keyword}",
+  "searchList": "//div[contains(@class,'ft-poster')]",
+  "searchName": "//a",
+  "searchLink": "//a",
+  "lineNames": "",
+  "lineList": "//div[contains(@class,'ft-ep-pane')]",
+  "episode": "//a",
+  "antiCrawlerConfig": {
+    "enabled": false,
+    "captchaType": 1,
+    "captchaImage": "",
+    "captchaInput": "",
+    "captchaButton": "",
+    "captchaDetectType": 1,
+    "captchaDetectValue": "",
+    "captchaScript": ""
+  }
+}

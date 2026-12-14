@@ -198,5 +198,21 @@
     "path": "zakoway.json",
     "updateTime": "1797150046726",
     "api": "2"
+  },
+  {
+    "name": "cyfz",
+    "version": "1.1",
+    "icon": "https://www.cyfz.org/favicon.ico",
+    "path": "cyfz.json",
+    "updateTime": "1797238291244",
+    "api": "2"
+  },
+  {
+    "name": "Fantuan",
+    "version": "3.0",
+    "icon": "https://acgfta.com/favicon.ico",
+    "path": "Fantuan.json",
+    "updateTime": "1797238291243",
+    "api": "1"
   }
 ]
