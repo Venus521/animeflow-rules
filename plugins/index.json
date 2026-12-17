@@ -214,5 +214,13 @@
     "path": "Fantuan.json",
     "updateTime": "1797238291243",
     "api": "1"
+  },
+  {
+    "name": "blbl",
+    "version": "1.0",
+    "icon": "https://www.blbl.tv/favicon.ico",
+    "path": "blbl.json",
+    "updateTime": "1797549428546",
+    "api": "1"
   }
 ]

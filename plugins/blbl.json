@@ -1,0 +1,14 @@
+{
+  "api": "1",
+  "version": "1.0",
+  "name": "blbl",
+  "iconUrl": "https://www.blbl.tv/favicon.ico",
+  "baseUrl": "https://www.blbl.tv/",
+  "searchUrl": "https://www.blbl.tv/index.php/vod/search.html?wd={keyword}",
+  "searchList": "//div[@class='module-card-item module-item']",
+  "searchName": "//div[@class='module-card-item-title']",
+  "searchLink": "//a[@class='module-card-item-poster']",
+  "lineNames": "",
+  "lineList": "//div[@class='module-play-list']",
+  "episode": "//a[@class='module-play-list-link']"
+}
