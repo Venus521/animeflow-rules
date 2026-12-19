@@ -222,5 +222,13 @@
     "path": "blbl.json",
     "updateTime": "1797549428546",
     "api": "1"
+  },
+  {
+    "name": "lzizy",
+    "version": "1.0.1",
+    "icon": "https://lzizy.net/favicon.ico",
+    "path": "lzizy.json",
+    "updateTime": "1797720130272",
+    "api": "2"
   }
 ]

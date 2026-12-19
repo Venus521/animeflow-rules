@@ -1,0 +1,53 @@
+{
+  "api": "2",
+  "version": "1.0.1",
+  "name": "lzizy",
+  "iconUrl": "https://lzizy.net/favicon.ico",
+  "baseUrl": "https://lzizy.net/",
+  "searchUrl": "",
+  "searchList": "",
+  "searchName": "",
+  "searchLink": "",
+  "lineNames": "",
+  "lineList": "",
+  "episode": "",
+  "searchMode": "api",
+  "chapterMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "method": "GET",
+      "url": "https://lzizy.net/api.php/provide/vod/",
+      "headers": {
+        "Accept": "application/json",
+        "Referer": "https://lzizy.net/"
+      },
+      "query": {
+        "ac": "detail",
+        "wd": "{keyword}"
+      }
+    },
+    "listPath": "$.list[*]",
+    "namePath": "$.vod_name",
+    "sourcePath": "$.vod_id"
+  },
+  "chapterApiConfig": {
+    "request": {
+      "method": "GET",
+      "url": "https://lzizy.net/api.php/provide/vod/",
+      "headers": {
+        "Accept": "application/json",
+        "Referer": "https://lzizy.net/"
+      },
+      "query": {
+        "ac": "detail",
+        "ids": "{source}"
+      }
+    },
+    "format": "delimited",
+    "roadNamesPath": "$.list[0].vod_play_from",
+    "roadEpisodesPath": "$.list[0].vod_play_url",
+    "roadSeparator": "$$$",
+    "episodeSeparator": "#",
+    "fieldSeparator": "$"
+  }
+}
