@@ -230,5 +230,13 @@
     "path": "lzizy.json",
     "updateTime": "1797720130272",
     "api": "2"
+  },
+  {
+    "name": "mifun",
+    "version": "1.1",
+    "icon": "https://ios.mifun.org/favicon.ico",
+    "path": "mifun.json",
+    "updateTime": "1797807556814",
+    "api": "1"
   }
 ]
